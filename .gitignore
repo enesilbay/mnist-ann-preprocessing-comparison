@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+models/
+*.keras
+
+.env
+.DS_Store
+Thumbs.db
